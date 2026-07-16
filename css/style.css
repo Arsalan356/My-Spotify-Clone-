@@ -1,0 +1,391 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wdth,wght@0,75..100,100..900;1,75..100,100..900&display=swap");
+
+:root {
+  --a: 0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto", sans-serif;
+}
+
+body {
+  background-color: black;
+  color: white;
+}
+
+.left {
+  width: 25vw;
+  padding: 10px;
+  height: 100vh;
+}
+
+.left .close {
+  position: absolute;
+  right: 31px;
+  top: 25px;
+  width: 29px;
+}
+.right {
+  width: 75vw;
+}
+
+.home {
+}
+.home ul li {
+  display: flex;
+  gap: 15px;
+  width: 14px;
+  list-style: none;
+  padding-top: 14px;
+  font-weight: bold;
+}
+
+.heading {
+  display: flex;
+  gap: 15px;
+  width: 100%;
+  padding-top: 14px;
+  padding: 23px 14px;
+  font-weight: bold;
+  align-items: center;
+  font-size: 13px;
+}
+.heading img {
+  width: 30px;
+}
+
+.library {
+  min-height: 78vh;
+  position: relative;
+}
+
+.footer {
+  padding: 10px 0;
+  position: absolute;
+  bottom: 0;
+}
+.footer ul {
+  display: flex;
+  color: grey;
+  list-style: none;
+  flex-wrap: wrap;
+}
+
+.footer li {
+  width: 88px;
+}
+.footer a {
+  font-size: 10px;
+  color: grey;
+  /* padding: 34px; */
+}
+
+.right {
+  margin: 15px 0px;
+  position: relative;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  background: rgb(37 36 36);
+}
+
+.header > * {
+  padding: 20px;
+}
+
+.spotifyPlaylists {
+  padding: 16px;
+}
+.spotifyPlaylists h1 {
+  padding: 5px;
+}
+.cardContainer {
+  margin: 20px 30px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  overflow-y: auto;
+  max-height: 63vh;
+}
+.card {
+  width: 200px;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: rgb(28, 28, 28);
+  position: relative;
+  transition: all 0.9s;
+}
+
+.card:hover {
+  background-color: rgb(110, 109, 109);
+  cursor: pointer;
+  --a: 1;
+}
+.card > * {
+  padding-top: 10px;
+}
+.card img {
+  width: 100%;
+  object-fit: contain;
+}
+
+.play {
+  position: absolute;
+  top: 151px;
+  right: 16px;
+  opacity: var(--a);
+  transition: all 1s ease-out;
+}
+
+.buttons > * {
+  margin: 0 12px;
+}
+.signupbtn {
+  background-color: rgb(37 36 36);
+  color: rgb(173, 172, 172);
+  font-weight: bold;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.signupbtn:hover {
+  font-size: 17px;
+  color: white;
+}
+
+.loginbtn {
+  background-color: white;
+  border-radius: 21px;
+  color: black;
+
+  padding: 10px;
+  width: 79px;
+  cursor: pointer;
+}
+.loginbtn:hover {
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 17px;
+}
+
+.playbar {
+  position: fixed;
+  bottom: 15px;
+  filter: invert(1);
+  background-color: #d8cdcdf7;
+  border-radius: 10px;
+  width: 70vw;
+  padding: 12px 0;
+  min-height: 40px;
+}
+
+.songbuttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+.songList {
+  height: 460px;
+  overflow: auto;
+  margin-bottom: 44px;
+}
+.songList ul {
+  padding: 0 12px;
+}
+
+.hamburger {
+  display: none;
+  cursor: pointer;
+}
+
+.hamburgerContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+}
+.songList ul li {
+  list-style-type: decimal;
+  display: flex;
+  gap: 10px;
+  cursor: pointer;
+  border: 1px solid white;
+  margin: 12px 0;
+  padding: 11px;
+  border-radius: 5px;
+  justify-content: space-between;
+}
+
+.songList .info {
+  font-size: 13px;
+  width: 344px;
+}
+
+.info div {
+  word-break: break-all;
+}
+.playnow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.playnow span {
+  font-size: 14px;
+  width: 64px;
+  padding: 10px;
+}
+
+.seekbar {
+  height: 4px;
+  width: 98%;
+  background-color: black;
+  position: absolute;
+  bottom: 0;
+  border-radius: 10px;
+  margin: 10px 6px;
+  cursor: pointer;
+}
+
+.circle {
+  width: 13px;
+  height: 13px;
+  border-radius: 13px;
+  background-color: black;
+  position: relative;
+  bottom: 5px;
+  left: 0%;
+  transition: left 0.5s;
+}
+
+.songbuttons img {
+  cursor: pointer;
+}
+
+.timevol {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 295px;
+}
+.songinfo {
+  width: 250px;
+  color: black;
+}
+.songtime {
+  color: black;
+}
+
+.volume {
+  display: flex;
+  justify-self: center;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.range {
+  padding-top: 3px;
+}
+
+.range input {
+  cursor: pointer;
+}
+.abovebar {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 15px;
+}
+
+@media (max-width: 1400px) {
+  .left {
+    background-color: black;
+    position: absolute;
+    left: -130%;
+    transition: all 0.3s;
+    z-index: 1;
+    width: 400px;
+    padding: 0;
+  }
+
+  .right {
+    width: 100vw;
+    margin: 0;
+  }
+  .hamburger {
+    display: block;
+  }
+  .signupbtn {
+    font-size: 13px;
+  }
+  .signupbtn {
+    font-size: 13px;
+  }
+  .playbar {
+    width: calc(100vw - 30px);
+    bottom: 10px;
+  }
+  .songinfo {
+    width: auto;
+  }
+  .seekbar {
+    width: calc(100vw - 50px);
+  }
+
+  .card {
+    width: 200px;
+  }
+  .cardContainer {
+    margin: 0;
+    justify-content: center;
+    max-height: 64vh;
+    /* overflow-y: unset; */
+  }
+  .abovebar {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    align-items: center;
+    font-size: 18px;
+  }
+  .timevol {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 13px;
+  }
+}
+
+@media (max-width: 431px) {
+  .left{
+    width: 373px;
+  }
+  .card {
+    width: 75vw;
+  }
+  .cardContainer {
+    max-height: 64vh;
+  }
+  .abovebar {
+    gap: 13px;
+    margin: 15px 15px;
+  }
+  .header>*{
+    padding: 2px;
+  }
+
+}
+
+@media (max-width: 390px) {
+ .cardContainer {
+    height: 53vh;
+  }
+}
